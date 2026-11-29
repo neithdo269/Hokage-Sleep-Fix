@@ -2,12 +2,12 @@
 
 ![Hokage Sleep Fix Banner](images/Hokage_Sleep_Fix_Banner.png)
 
-[![Support on Gumroad](https://img.shields.io/badge/Support%20on-Gumroad-ff90e8?style=for-the-badge&logo=gumroad&logoColor=black)](https://thienav.gumroad.com/l/hackerred-cyberpunk-hud-suite)
+[![Support on Gumroad](https://img.shields.io/badge/Support%20on-Gumroad-ff90e8?style=for-the-badge&logo=gumroad&logoColor=black)](https://thienav.gumroad.com/l/hackerred-cyberpunk-hud-suite?wanted=true)
 [![GitHub Stars](https://img.shields.io/github/stars/neithdo269/Hokage-Sleep-Fix?style=for-the-badge&color=crimson)](https://github.com/neithdo269/Hokage-Sleep-Fix)
 
 > **A complete Reverse-Engineering, Red Team DLL Proxy (IAT Hook), Binary Patch, and ACPI Lid Fix toolkit** for the infamous **"Black Screen Deadlock"** on **ASUS ROG GL552VX / GL552VW / GL552JX** (Intel Skylake i7-6700HQ / HM170 Chipset / Intel HD 530 + GTX 950M/960M) running Windows 10 / Windows 11.
 
-💡 **Want the full offline Cyberpunk HUD & 4K Wallpaper Suite?** Grab [**HackerRed Cyberpunk HUD Suite**](https://thienav.gumroad.com/l/hackerred-cyberpunk-hud-suite) on Gumroad to support this open-source project!
+💡 **Want the full offline Cyberpunk HUD & 4K Wallpaper Suite?** Grab [**HackerRed Cyberpunk HUD Suite**](https://thienav.gumroad.com/l/hackerred-cyberpunk-hud-suite?wanted=true) on Gumroad to support this open-source project!
 
 ---
 
