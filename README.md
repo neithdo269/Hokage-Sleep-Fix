@@ -62,6 +62,23 @@ Located in [`RedTeam_Hook/`](RedTeam_Hook/):
 
 ---
 
+## 🐧 Linux & 🍎 macOS (Hackintosh) Fixes
+
+The same Skylake HM170 + Intel HD 530 eDP + ASUS WMI bugs also affect **Linux** and **macOS (OpenCore)** on the GL552VX:
+
+### 🐧 Linux ([`Linux_Fix/`](Linux_Fix/))
+- **Fix Script:** `sudo bash Linux_Fix/fix_gl552vx_linux.sh`
+  - **Systemd & Lid Close:** Configures `/etc/systemd/logind.conf.d/99-gl552vx-no-sleep.conf` (`HandleSuspendKey=lock`, `HandleLidSwitch=ignore`, `IdleAction=ignore`) and masks `sleep.target` / `suspend.target` / `hibernate.target`.
+  - **Hotkey Override (`udev`):** Installs [`Linux_Fix/90-asus-gl552vx-hotkeys.hwdb`](Linux_Fix/90-asus-gl552vx-hotkeys.hwdb) to remap `Asus WMI hotkeys` `Fn+F1` (`0x5e`) → `screenlock` and neutralize `Fn+F7` (`0x6c`).
+  - **Kernel Parameters (GRUB):** Adds `i915.enable_psr=0` (prevents Intel HD 530 eDP link training failure after display off) and `pcie_aspm=off` (prevents HM170 PCIe freeze).
+
+### 🍎 macOS / Hackintosh ([`macOS_Hackintosh_Fix/`](macOS_Hackintosh_Fix/))
+- **Fix Script:** `sudo bash macOS_Hackintosh_Fix/fix_gl552vx_macos.sh`
+  - Configures `pmset` (`hibernatemode 0`, `standby 0`, `autopoweroff 0`, `powernap 0`, `disablesleep 1`) to eliminate S3 wake panics and lid-close freezes.
+  - **OpenCore `config.plist` `boot-args`:** Add `-wegnoegpu igfxfw=2 igfxonln=1` (disables unsupported GTX 950M Optimus dGPU via WhateverGreen and forces Intel HD 530 eDP online on display wake).
+
+---
+
 ## 🚀 Quick Start
 
 1. **Deploy Red Team DLL Proxy + IAT Hook (Run as Administrator):**

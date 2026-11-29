@@ -1,0 +1,7 @@
+# /etc/udev/hwdb.d/90-asus-gl552vx-hotkeys.hwdb
+# Neutralizes ASUS WMI Fn+F1 (Sleep) and Fn+F7 (Display Off) on GL552VX
+# Remaps Fn+F1 -> coffee/screenlock-safe key, Fn+F7 -> reserved (no eDP cut)
+
+evdev:name:Asus WMI hotkeys:*
+ KEYBOARD_KEY_5e=screenlock
+ KEYBOARD_KEY_6c=reserved
